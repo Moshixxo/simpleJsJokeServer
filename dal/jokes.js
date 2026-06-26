@@ -1,4 +1,3 @@
 export let jokes = [
-    {joke:"haha",id:0},
-    {joke:"wow",id:1}
+    {joke:"The first joke is on me, who made this project",id:0},
 ]
